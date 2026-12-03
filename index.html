@@ -303,7 +303,14 @@
     .hero-actions .btn { padding: .6rem 1.1rem; font-size: .92rem; }
     .hero-lead { max-width: 20rem; font-size: 1rem; }
     .hero h1 { max-width: 9em; }
-    .hero-content { padding-top: 1rem; padding-bottom: 28rem; }
+    .hero { align-items: start; }
+    .hero-content { padding-top: 1.5rem; padding-bottom: 12rem; }
+    .trust { position: absolute; left: 1rem; right: 1rem; bottom: calc(var(--bar-h) + 1rem); margin: 0; }
+    @media (min-width: 800px) {
+      .hero { align-items: end; }
+      .hero-content { padding-top: 5.5rem; padding-bottom: 6.5rem; }
+      .trust { left: max(1rem, calc((100% - var(--max)) / 2)); bottom: 2rem; }
+    }
     .trust {
       display: flex;
       flex-wrap: wrap;
