@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Atelje Baršun — tapacirani nameštaj po meri, Novi Sad</title>
+  <title>Atelje Meka Nit — tapacirani nameštaj po meri, Novi Sad</title>
   <meta name="description" content="Demo sajt ateljea za tapaciranje i izradu nameštaja po meri u Novom Sadu. Ručni rad, izbor tkanina i besplatan pregled. Dizajn: WebGlow Studio.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#16362E">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="#">
-  <meta property="og:title" content="Atelje Baršun — tapacirani nameštaj po meri">
+  <meta property="og:title" content="Atelje Meka Nit — tapacirani nameštaj po meri">
   <meta property="og:description" content="Ručni rad iz Novog Sada. Pretapaciranje, izrada po meri i restauracija.">
   <meta property="og:image" content="images/hero.jpg">
   <meta property="og:locale" content="sr_RS">
@@ -745,6 +745,19 @@
       background: var(--line);
     }
     .map iframe { width: 100%; height: 300px; border: 0; }
+    .map-quiet {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .map-quiet p {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: .12em;
+      color: var(--muted);
+    }
     .map-link { margin: .7rem 0 0; font-size: .92rem; }
     .map-link a { font-weight: 600; text-decoration: none; }
     .map-link a:hover { text-decoration: underline; }
@@ -917,14 +930,14 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="#pocetak" aria-label="Atelje Baršun, početak stranice">
+      <a class="logo" href="#pocetak" aria-label="Atelje Meka Nit, početak stranice">
         <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
           <rect width="32" height="32" rx="8" fill="#16362E"/>
           <path d="M8 18.5V16a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2.5M7 19h18v3.2a1.3 1.3 0 0 1-1.3 1.3H8.3A1.3 1.3 0 0 1 7 22.2V19Z" fill="none" stroke="#F3EEE4" stroke-width="1.7" stroke-linejoin="round"/>
           <path d="M10 14V11.2A2.2 2.2 0 0 1 12.2 9h7.6A2.2 2.2 0 0 1 22 11.2V14" fill="none" stroke="#C4A574" stroke-width="1.6" stroke-linecap="round"/>
         </svg>
         <span>
-          <span class="logo-name">Atelje Baršun</span>
+          <span class="logo-name">Atelje Meka Nit</span>
           <span class="logo-sub">Nameštaj po meri</span>
         </span>
       </a>
@@ -955,7 +968,7 @@
 
   <main id="sadrzaj">
     <section class="hero" id="pocetak">
-      <img class="hero-img" src="images/hero.jpg" alt="Dnevna soba sa trosedom u tamnozelenom baršunu, orahovim stolom i krem zavesama" width="1280" height="720">
+      <img class="hero-img" src="images/hero.jpg" alt="Dnevna soba sa trosedom u tamnozelenom somotu, orahovim stolom i krem zavesama" width="1280" height="720">
       <div class="hero-content">
         <p class="eyebrow">Tapetarija · Novi Sad</p>
         <h1>Nameštaj po meri,<br> <em>sašiven da traje.</em></h1>
@@ -1016,11 +1029,11 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="4" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="13" width="7" height="7" rx="1.2" stroke="currentColor" stroke-width="1.7"/></svg>
               </span>
               <h3>Izbor tkanina</h3>
-              <p>Baršun, lan, bukle i koža — više od 200 uzoraka. Pomažemo vam da odaberete ono što traje i što volite da gledate.</p>
+              <p>Somot, lan, bukle i koža — više od 200 uzoraka. Pomažemo vam da odaberete ono što traje i što volite da gledate.</p>
             </article>
           </div>
           <figure class="usluge-visual reveal">
-            <img src="images/galerija-tkanine.jpg" alt="Uzorci tkanina: zeleni baršun, lan, koža, bukle i vuna na orahovom stolu" width="1152" height="864">
+            <img src="images/galerija-tkanine.jpg" alt="Uzorci tkanina: zeleni somot, lan, koža, bukle i vuna na orahovom stolu" width="1152" height="864">
             <figcaption>Uzorci koje donosimo na pregled ili koje možete da vidite u ateljeu.</figcaption>
           </figure>
         </div>
@@ -1036,8 +1049,8 @@
         </div>
         <div class="gal-grid" id="galerija-grid">
           <figure class="gal-item reveal">
-            <img src="images/galerija-sofa.jpg" alt="Trosed u tamnozelenom baršunu, ravne linije i orahove noge" width="1152" height="864" data-full="images/galerija-sofa.jpg">
-            <figcaption>Trosed · baršun „šumski zeleni“</figcaption>
+            <img src="images/galerija-sofa.jpg" alt="Trosed u tamnozelenom somotu, ravne linije i orahove noge" width="1152" height="864" data-full="images/galerija-sofa.jpg">
+            <figcaption>Trosed · somot „šumski zeleni“</figcaption>
           </figure>
           <figure class="gal-item reveal">
             <img src="images/galerija-fotelja.jpg" alt="Fotelja od krem buklea sa zakrivljenim ramom od oraha" width="1152" height="864" data-full="images/galerija-fotelja.jpg">
@@ -1048,19 +1061,19 @@
             <figcaption>Uzglavlje po meri · lan</figcaption>
           </figure>
           <figure class="gal-item reveal">
-            <img src="images/galerija-stolice.jpg" alt="Trpezarijske stolice u terakota baršunu oko orahovog stola" width="1152" height="864" data-full="images/galerija-stolice.jpg">
-            <figcaption>Trpezarijske stolice · baršun</figcaption>
+            <img src="images/galerija-stolice.jpg" alt="Trpezarijske stolice u terakota somotu oko orahovog stola" width="1152" height="864" data-full="images/galerija-stolice.jpg">
+            <figcaption>Trpezarijske stolice · somot</figcaption>
           </figure>
           <figure class="gal-item reveal">
-            <img src="images/galerija-tabure.jpg" alt="Pravougaoni tabure u senf baršunu sa okruglim orahovim nogama" width="1152" height="864" data-full="images/galerija-tabure.jpg">
-            <figcaption>Tabure · senf baršun</figcaption>
+            <img src="images/galerija-tabure.jpg" alt="Pravougaoni tabure u senf somotu sa okruglim orahovim nogama" width="1152" height="864" data-full="images/galerija-tabure.jpg">
+            <figcaption>Tabure · senf somot</figcaption>
           </figure>
           <figure class="gal-item reveal">
             <img src="images/galerija-radionica.jpg" alt="Radionički sto ateljea sa rolama tkanina, makazama i čekićem pod visilicom" width="1152" height="864" data-full="images/galerija-radionica.jpg">
             <figcaption>Pogled u atelje</figcaption>
           </figure>
           <figure class="gal-item reveal">
-            <img src="images/hero.jpg" alt="Gotov trosed u dnevnoj sobi, zeleni baršun i toplo prirodno svetlo" width="1280" height="720" data-full="images/hero.jpg">
+            <img src="images/hero.jpg" alt="Gotov trosed u dnevnoj sobi, zeleni somot i toplo prirodno svetlo" width="1280" height="720" data-full="images/hero.jpg">
             <figcaption>Trosed u domu klijenta</figcaption>
           </figure>
         </div>
@@ -1072,10 +1085,10 @@
         <div class="section-head reveal">
           <p class="kicker">Pre i posle</p>
           <h2>Isti trosed, novi život</h2>
-          <p class="lead">Povucite liniju i uporedite istrošenu tkaninu sa novim baršunom. Konstrukcija je sačuvana, promenjeni su sunđer i presvlaka.</p>
+          <p class="lead">Povucite liniju i uporedite istrošenu tkaninu sa novim somotom. Konstrukcija je sačuvana, promenjeni su sunđer i presvlaka.</p>
         </div>
         <div class="ba reveal" id="ba" style="--pos: 52%">
-          <img src="images/after-sofa.jpg" alt="Posle: isti trosed u novom tamnozelenom baršunu, uredni šavovi i pun jastuci" width="1280" height="720">
+          <img src="images/after-sofa.jpg" alt="Posle: isti trosed u novom tamnozelenom somotu, uredni šavovi i pun jastuci" width="1280" height="720">
           <img class="ba-before" src="images/before-sofa.jpg" alt="Pre: istrošen trosed u izbledeloj bež tkanini, pre tapaciranja" width="1280" height="720">
           <div class="ba-line" aria-hidden="true"></div>
           <div class="ba-handle" aria-hidden="true">
@@ -1147,7 +1160,7 @@
             <label for="tkanina">Vrsta tkanine</label>
             <select id="tkanina" name="tkanina">
               <option value="standard" selected>Standard (lan, pamuk)</option>
-              <option value="premium">Premium (baršun, bukle)</option>
+              <option value="premium">Premium (somot, bukle)</option>
               <option value="koza">Koža</option>
             </select>
           </div>
@@ -1239,21 +1252,21 @@
           <ul class="info-list">
             <li>
               <span>Adresa</span>
-              <a href="https://maps.google.com/?q=Futoška+56,+Novi+Sad,+Srbija" rel="noopener noreferrer" target="_blank">Futoška 56, 21000 Novi Sad</a>
+              Ulica primera 1, Novi Sad
             </li>
             <li>
               <span>Telefon</span>
-              <a href="tel:+381634552180">063 455 2180</a>
+              <a href="tel:+381600000000">060 000 0000</a>
             </li>
             <li>
               <span>Mejl</span>
-              <a href="mailto:info@ateljebarsun.rs">info@ateljebarsun.rs</a>
+              <a href="mailto:kontakt@primer.rs">kontakt@primer.rs</a>
             </li>
             <li>
               <span>Poruke</span>
-              <a href="https://wa.me/381634552180" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a href="https://wa.me/381600000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
               ·
-              <a href="viber://chat?number=%2B381634552180">Viber</a>
+              <a href="viber://chat?number=%2B381600000000">Viber</a>
             </li>
           </ul>
           <div class="hours">
@@ -1271,10 +1284,9 @@
               </tbody>
             </table>
           </div>
-          <div class="map">
-            <iframe title="Mapa: Atelje Baršun, Futoška 56, Novi Sad" src="https://maps.google.com/maps?q=Futoska+56,+Novi+Sad,+Serbia&amp;hl=sr&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <div class="map map-quiet" aria-hidden="true">
+            <p>Novi Sad</p>
           </div>
-          <p class="map-link"><a href="https://maps.google.com/?q=Futoska+56,+Novi+Sad,+Serbia" rel="noopener noreferrer" target="_blank">Otvori lokaciju u Google mapama</a></p>
         </div>
 
         <div class="form-box reveal" id="zakazi">
@@ -1305,7 +1317,7 @@
             </div>
             <div class="field">
               <label for="poruka">Poruka</label>
-              <textarea id="poruka" name="poruka" rows="4" placeholder="Npr. trosed u dnevnoj sobi, želimo baršun…"></textarea>
+              <textarea id="poruka" name="poruka" rows="4" placeholder="Npr. trosed u dnevnoj sobi, želimo somot…"></textarea>
             </div>
             <button class="btn btn-primary" type="submit">Pošalji zahtev</button>
             <p class="form-success" id="form-ok" role="status">Hvala. Ovo je demo sajt, pa poruka nije poslata. Na pravom sajtu bi atelje dobio vaš zahtev.</p>
@@ -1319,12 +1331,12 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <h2>Atelje Baršun</h2>
-          <p>Tapacirani nameštaj po meri. Futoška 56, Novi Sad.</p>
+          <h2>Atelje Meka Nit</h2>
+          <p>Tapacirani nameštaj po meri. Ulica primera 1, Novi Sad.</p>
         </div>
         <div>
-          <p><a href="tel:+381634552180">063 455 2180</a><br>
-          <a href="mailto:info@ateljebarsun.rs">info@ateljebarsun.rs</a></p>
+          <p><a href="tel:+381600000000">060 000 0000</a><br>
+          <a href="mailto:kontakt@primer.rs">kontakt@primer.rs</a></p>
         </div>
         <div>
           <p>Pon–Pet 08:00–16:30<br>Subota 09:00–14:00<br>Nedelja zatvoreno</p>
@@ -1335,7 +1347,7 @@
   </footer>
 
   <nav class="bottom-bar" aria-label="Brze akcije">
-    <a href="tel:+381634552180">
+    <a href="tel:+381600000000">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.8c.4-.4.9-.6 1.5-.5l2.2.5c.7.15 1.2.7 1.3 1.4l.3 2.2a1.5 1.5 0 0 1-.8 1.5l-1.2.6a12.2 12.2 0 0 0 5.7 5.7l.6-1.2a1.5 1.5 0 0 1 1.5-.8l2.2.3c.7.1 1.2.6 1.4 1.3l.5 2.2c.1.5 0 1.1-.5 1.5l-1.5 1.4c-.5.5-1.3.7-2 .5C10.4 21 3 13.6 1.9 6.3c-.2-.7 0-1.5.5-2L6.5 3.8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
       Pozovi
     </a>
@@ -1346,10 +1358,10 @@
   </nav>
 
   <div class="chat-float">
-    <a class="wa" href="https://wa.me/381634552180" target="_blank" rel="noopener noreferrer" aria-label="Pišite na WhatsApp">
+    <a class="wa" href="https://wa.me/381600000000" target="_blank" rel="noopener noreferrer" aria-label="Pišite na WhatsApp">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.1 4.9A10 10 0 0 0 3.3 16.6L2 22l5.5-1.3A10 10 0 0 0 19.1 4.9ZM12 20.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.3.8.9-3.2-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.3 0-.4.1-.6l.4-.5c.1-.1.1-.3.2-.4 0-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.7.7-.7 1.7s.8 2 10.20.0.4 1.4 2.1 2.3c1.4.8 1.8 1 10.0.1.5.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z"/></svg>
     </a>
-    <a class="vb" href="viber://chat?number=%2B381634552180" aria-label="Pišite na Viber">
+    <a class="vb" href="viber://chat?number=%2B381600000000" aria-label="Pišite na Viber">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.2 2H8.7C5.9 2 4 3.9 4 6.8v7.3c0 2.9 1.9 4.8 4.7 4.8h.3l.2 2.2c.1.6.7.8 1.2.4l2.8-2.6h4.9c2.8 0 4.8-1.9 4.8-4.8V6.8C23 3.9 21 2 18.2 2Zm-1.3 11.6c-.2.5-1.1 1-1.6 1.1-.4.1-1 .1-1.6-.1-.4-.1-1-.4-1.7-.8-1.2-.7-2-1.5-2.6-2.6-.3-.6-.6-1.2-.7-1.6-.2-.6-.1-1.1 0-1.5.1-.5.6-1.4 1.1-1.6.2-.1.4-.1.5 0l1.6.8c.2.1.3.2.3.4 0 .1 0 .2-.1.4l-.4.6c-.1.1-.1.3 0 .4.3.5.8 1.1 1.4 1.5.2.1.3.1.5 0l.6-.4c.1-.1.3-.1.4 0l1.4 1c.2.1.2.3.2.5 0 .1 0 .2-.1.4Z"/></svg>
     </a>
   </div>
